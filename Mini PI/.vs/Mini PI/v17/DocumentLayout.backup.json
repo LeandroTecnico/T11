@@ -1,0 +1,204 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\leandro.hffilho\\source\\repos\\Mini PI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1B768F2E-0FED-4E0A-910B-2917914E23E1}|Mini PI\\Mini PI.csproj|c:\\users\\leandro.hffilho\\source\\repos\\mini pi\\mini pi\\formlistaprodutos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B768F2E-0FED-4E0A-910B-2917914E23E1}|Mini PI\\Mini PI.csproj|solutionrelative:mini pi\\formlistaprodutos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B768F2E-0FED-4E0A-910B-2917914E23E1}|Mini PI\\Mini PI.csproj|c:\\users\\leandro.hffilho\\source\\repos\\mini pi\\mini pi\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B768F2E-0FED-4E0A-910B-2917914E23E1}|Mini PI\\Mini PI.csproj|solutionrelative:mini pi\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B768F2E-0FED-4E0A-910B-2917914E23E1}|Mini PI\\Mini PI.csproj|c:\\users\\leandro.hffilho\\source\\repos\\mini pi\\mini pi\\formlistaprodutos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1B768F2E-0FED-4E0A-910B-2917914E23E1}|Mini PI\\Mini PI.csproj|solutionrelative:mini pi\\formlistaprodutos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B768F2E-0FED-4E0A-910B-2917914E23E1}|Mini PI\\Mini PI.csproj|c:\\users\\leandro.hffilho\\source\\repos\\mini pi\\mini pi\\formmovimentacao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1B768F2E-0FED-4E0A-910B-2917914E23E1}|Mini PI\\Mini PI.csproj|solutionrelative:mini pi\\formmovimentacao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B768F2E-0FED-4E0A-910B-2917914E23E1}|Mini PI\\Mini PI.csproj|C:\\Users\\leandro.hffilho\\source\\repos\\Mini PI\\mini pi\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1B768F2E-0FED-4E0A-910B-2917914E23E1}|Mini PI\\Mini PI.csproj|solutionrelative:mini pi\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B768F2E-0FED-4E0A-910B-2917914E23E1}|Mini PI\\Mini PI.csproj|c:\\users\\leandro.hffilho\\source\\repos\\mini pi\\mini pi\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B768F2E-0FED-4E0A-910B-2917914E23E1}|Mini PI\\Mini PI.csproj|solutionrelative:mini pi\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B768F2E-0FED-4E0A-910B-2917914E23E1}|Mini PI\\Mini PI.csproj|c:\\users\\leandro.hffilho\\source\\repos\\mini pi\\mini pi\\produtodao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B768F2E-0FED-4E0A-910B-2917914E23E1}|Mini PI\\Mini PI.csproj|solutionrelative:mini pi\\produtodao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B768F2E-0FED-4E0A-910B-2917914E23E1}|Mini PI\\Mini PI.csproj|c:\\users\\leandro.hffilho\\source\\repos\\mini pi\\mini pi\\formmovimentacao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B768F2E-0FED-4E0A-910B-2917914E23E1}|Mini PI\\Mini PI.csproj|solutionrelative:mini pi\\formmovimentacao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B768F2E-0FED-4E0A-910B-2917914E23E1}|Mini PI\\Mini PI.csproj|c:\\users\\leandro.hffilho\\source\\repos\\mini pi\\mini pi\\movimentacaodao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B768F2E-0FED-4E0A-910B-2917914E23E1}|Mini PI\\Mini PI.csproj|solutionrelative:mini pi\\movimentacaodao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B768F2E-0FED-4E0A-910B-2917914E23E1}|Mini PI\\Mini PI.csproj|c:\\users\\leandro.hffilho\\source\\repos\\mini pi\\mini pi\\movimentacao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B768F2E-0FED-4E0A-910B-2917914E23E1}|Mini PI\\Mini PI.csproj|solutionrelative:mini pi\\movimentacao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B768F2E-0FED-4E0A-910B-2917914E23E1}|Mini PI\\Mini PI.csproj|c:\\users\\leandro.hffilho\\source\\repos\\mini pi\\mini pi\\conexao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B768F2E-0FED-4E0A-910B-2917914E23E1}|Mini PI\\Mini PI.csproj|solutionrelative:mini pi\\conexao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FormMovimentacao.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\leandro.hffilho\\source\\repos\\Mini PI\\Mini PI\\FormMovimentacao.cs",
+              "RelativeDocumentMoniker": "Mini PI\\FormMovimentacao.cs",
+              "ToolTip": "C:\\Users\\leandro.hffilho\\source\\repos\\Mini PI\\Mini PI\\FormMovimentacao.cs [Projeto]",
+              "RelativeToolTip": "Mini PI\\FormMovimentacao.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T16:38:59.727Z",
+              "EditorCaption": " [Projeto]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FormListaProdutos.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\leandro.hffilho\\source\\repos\\Mini PI\\Mini PI\\FormListaProdutos.cs",
+              "RelativeDocumentMoniker": "Mini PI\\FormListaProdutos.cs",
+              "ToolTip": "C:\\Users\\leandro.hffilho\\source\\repos\\Mini PI\\Mini PI\\FormListaProdutos.cs [Projeto]",
+              "RelativeToolTip": "Mini PI\\FormListaProdutos.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T19:34:56.637Z",
+              "EditorCaption": " [Projeto]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Produto.cs",
+              "DocumentMoniker": "C:\\Users\\leandro.hffilho\\source\\repos\\Mini PI\\Mini PI\\Produto.cs",
+              "RelativeDocumentMoniker": "Mini PI\\Produto.cs",
+              "ToolTip": "C:\\Users\\leandro.hffilho\\source\\repos\\Mini PI\\Mini PI\\Produto.cs",
+              "RelativeToolTip": "Mini PI\\Produto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T18:35:34.336Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FormListaProdutos.cs",
+              "DocumentMoniker": "C:\\Users\\leandro.hffilho\\source\\repos\\Mini PI\\Mini PI\\FormListaProdutos.cs",
+              "RelativeDocumentMoniker": "Mini PI\\FormListaProdutos.cs",
+              "ToolTip": "C:\\Users\\leandro.hffilho\\source\\repos\\Mini PI\\Mini PI\\FormListaProdutos.cs",
+              "RelativeToolTip": "Mini PI\\FormListaProdutos.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAkwB8AAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T19:39:12.866Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\leandro.hffilho\\source\\repos\\Mini PI\\Mini PI\\Form1.cs",
+              "RelativeDocumentMoniker": "Mini PI\\Form1.cs",
+              "ToolTip": "C:\\Users\\leandro.hffilho\\source\\repos\\Mini PI\\Mini PI\\Form1.cs",
+              "RelativeToolTip": "Mini PI\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T19:31:28.257Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProdutoDAO.cs",
+              "DocumentMoniker": "C:\\Users\\leandro.hffilho\\source\\repos\\Mini PI\\Mini PI\\ProdutoDAO.cs",
+              "RelativeDocumentMoniker": "Mini PI\\ProdutoDAO.cs",
+              "ToolTip": "C:\\Users\\leandro.hffilho\\source\\repos\\Mini PI\\Mini PI\\ProdutoDAO.cs",
+              "RelativeToolTip": "Mini PI\\ProdutoDAO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T18:37:43.214Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\leandro.hffilho\\source\\repos\\Mini PI\\Mini PI\\Form1.cs",
+              "RelativeDocumentMoniker": "Mini PI\\Form1.cs",
+              "ToolTip": "C:\\Users\\leandro.hffilho\\source\\repos\\Mini PI\\Mini PI\\Form1.cs [Projeto]",
+              "RelativeToolTip": "Mini PI\\Form1.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T18:19:19.511Z",
+              "EditorCaption": " [Projeto]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FormMovimentacao.cs",
+              "DocumentMoniker": "C:\\Users\\leandro.hffilho\\source\\repos\\Mini PI\\Mini PI\\FormMovimentacao.cs",
+              "RelativeDocumentMoniker": "Mini PI\\FormMovimentacao.cs",
+              "ToolTip": "C:\\Users\\leandro.hffilho\\source\\repos\\Mini PI\\Mini PI\\FormMovimentacao.cs",
+              "RelativeToolTip": "Mini PI\\FormMovimentacao.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAkwDUAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T17:17:40.56Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MovimentacaoDAO.cs",
+              "DocumentMoniker": "C:\\Users\\leandro.hffilho\\source\\repos\\Mini PI\\Mini PI\\MovimentacaoDAO.cs",
+              "RelativeDocumentMoniker": "Mini PI\\MovimentacaoDAO.cs",
+              "ToolTip": "C:\\Users\\leandro.hffilho\\source\\repos\\Mini PI\\Mini PI\\MovimentacaoDAO.cs",
+              "RelativeToolTip": "Mini PI\\MovimentacaoDAO.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAswCcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T18:39:29.068Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Conexao.cs",
+              "DocumentMoniker": "C:\\Users\\leandro.hffilho\\source\\repos\\Mini PI\\Mini PI\\Conexao.cs",
+              "RelativeDocumentMoniker": "Mini PI\\Conexao.cs",
+              "ToolTip": "C:\\Users\\leandro.hffilho\\source\\repos\\Mini PI\\Mini PI\\Conexao.cs",
+              "RelativeToolTip": "Mini PI\\Conexao.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T18:36:50.341Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Movimentacao.cs",
+              "DocumentMoniker": "C:\\Users\\leandro.hffilho\\source\\repos\\Mini PI\\Mini PI\\Movimentacao.cs",
+              "RelativeDocumentMoniker": "Mini PI\\Movimentacao.cs",
+              "ToolTip": "C:\\Users\\leandro.hffilho\\source\\repos\\Mini PI\\Mini PI\\Movimentacao.cs",
+              "RelativeToolTip": "Mini PI\\Movimentacao.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T18:36:13.897Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
